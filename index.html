@@ -1,82 +1,181 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>UNIT — Radix Meme</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Unit Meme Token | Radix DeFi</title>
   <style>
-    body {
+    /* Reset básico */
+    * {
       margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      background: linear-gradient(180deg, #0b0f19, #000);
-      color: #ffffff;
-      text-align: center;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #f5f5f5;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
     }
     header {
-      padding: 80px 20px;
+      background: rgba(255, 180, 0, 0.85);
+      padding: 20px 0;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(255,180,0,0.3);
     }
-    h1 {
-      font-size: 3rem;
-      margin-bottom: 10px;
+    header h1 {
+      font-size: 2.8rem;
+      letter-spacing: 4px;
+      color: #1a1a1a;
+      font-weight: 900;
+      text-transform: uppercase;
+      text-shadow: 1px 1px 2px #fff9c4;
     }
-    h2 {
-      font-weight: 300;
-      color: #c7c7c7;
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: #1a1a1a;
+      font-weight: 700;
+      margin: 0 15px;
+      text-decoration: none;
+      font-size: 1.1rem;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #333333;
+      text-decoration: underline;
+    }
+    main {
+      flex: 1;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
     }
     section {
-      max-width: 900px;
-      margin: auto;
-      padding: 60px 20px;
+      margin-bottom: 60px;
     }
-    .card {
-      background: rgba(255,255,255,0.05);
-      border-radius: 12px;
-      padding: 30px;
-      margin: 20px 0;
+    h2 {
+      color: #ffc107;
+      font-size: 2rem;
+      margin-bottom: 15px;
+      border-bottom: 3px solid #ffb300;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    p, li {
+      font-size: 1.1rem;
+      color: #e0e0e0;
+    }
+    ul {
+      margin-top: 10px;
+      margin-left: 20px;
+      list-style: inside disc;
+      color: #ffd54f;
     }
     footer {
-      padding: 40px;
-      font-size: 14px;
-      color: #888;
+      background: rgba(255, 180, 0, 0.85);
+      padding: 15px 20px;
+      text-align: center;
+      color: #1a1a1a;
+      font-weight: 600;
+      font-size: 0.9rem;
+      box-shadow: 0 -4px 10px rgba(255,180,0,0.3);
+    }
+    a.social-link {
+      color: #fff;
+      margin-right: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      border: 2px solid #ffc107;
+      padding: 6px 12px;
+      border-radius: 25px;
+      transition: all 0.3s ease;
+    }
+    a.social-link:hover {
+      background: #ffc107;
+      color: #1a1a1a;
+      box-shadow: 0 0 10px #ffc107;
+    }
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+        letter-spacing: 2px;
+      }
+      nav a {
+        margin: 0 8px;
+        font-size: 1rem;
+      }
+      main {
+        margin: 20px 15px;
+      }
     }
   </style>
 </head>
 <body>
+  <header>
+    <h1>UNIT MEME TOKEN</h1>
+    <nav>
+      <a href="#tokenomics">Tokenomics</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-<header>
-  <h1>UNIT</h1>
-  <h2>The meme currency of Radix</h2>
-</header>
+  <main>
+    <section id="welcome">
+      <h2>Welcome to the People's DeFi Token on Radix</h2>
+      <p>
+        Unit Meme Token is a serious community-driven project built for the Radix network. We start with $100 locked liquidity, aiming to grow with transparency, fairness, and innovation. Join us as we transform DeFi together.
+      </p>
+    </section>
 
-<section>
-  <div class="card">
-    <h3>About</h3>
-    <p>
-      UNIT is a community-driven meme coin built on Radix,
-      focused on transparency, long-term vision and growth.
-    </p>
-  </div>
+    <section id="tokenomics">
+      <h2>Tokenomics</h2>
+      <p>Total supply: <strong>1,000,000,000 UNIT</strong></p>
+      <ul>
+        <li>40% Community & Staking Rewards (vesting 12 months)</li>
+        <li>20% Marketing & Partnerships</li>
+        <li>15% Team & Advisors (vesting 18 months)</li>
+        <li>10% Liquidity (locked 6 months)</li>
+        <li>10% Airdrop & Giveaways</li>
+        <li>5% Token Burn</li>
+      </ul>
+    </section>
 
-  <div class="card">
-    <h3>Vision</h3>
-    <p>
-      Bringing 1 billion users to Radix through memes, culture and decentralization.
-    </p>
-  </div>
+    <section id="roadmap">
+      <h2>Roadmap</h2>
+      <ul>
+        <li><strong>Q1 2026</strong> – Project launch & liquidity lock</li>
+        <li><strong>Q2 2026</strong> – Marketing & staking platform development</li>
+        <li><strong>Q3 2026</strong> – Partnerships & Radix DeFi integration</li>
+        <li><strong>Q4 2026</strong> – Mobile app launch & liquidity expansion</li>
+        <li><strong>2027+</strong> – Governance & new DeFi features</li>
+      </ul>
+    </section>
 
-  <div class="card">
-    <h3>Roadmap</h3>
-    <p>
-      Phase 1 — Launch & Website<br>
-      Phase 2 — Liquidity lock & Airdrop<br>
-      Phase 3 — Expansion & Community
-    </p>
-  </div>
-</section>
+    <section id="about">
+      <h2>About Unit Meme Token</h2>
+      <p>
+        We are a community-first project designed for people who believe in the future of DeFi on Radix. No empty promises, no hype. Just steady growth, transparency, and real value.
+      </p>
+    </section>
 
-<footer>
-  © 2026 UNIT — Built on Radix
-</footer>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Follow us and join the community:</p>
+      <a class="social-link" href="https://twitter.com/UnitMemeToken" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a class="social-link" href="https://t.me/UnitMemeToken" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <a class="social-link" href="mailto:contact@unitmemetoken.com">Email</a>
+    </section>
+  </main>
 
+  <footer>
+    &copy; 2026 Unit Meme Token. Built for the Radix community.
+  </footer>
 </body>
 </html>
